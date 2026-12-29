@@ -9,9 +9,8 @@
 name: CI Pool Provision
 
 on:
-  schedule:
-    # Runs every 30 minutes
-    - cron: "*/30 * * * *"
+  # 2026-12-29 停用定时补池：GitHub 已因仓库 60 天无推送自动置为 disabled_inactivity，
+  # 同时移除 schedule，避免仓库再活跃后被重新排期。需要补池时手动 workflow_dispatch。
   workflow_dispatch:
 
 permissions:
